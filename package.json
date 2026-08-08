@@ -1,0 +1,30 @@
+{
+  "name": "@jkopsala/dota2-heroes",
+  "version": "1.0.0",
+  "description": "Complete list of Dota 2 heroes with names, primary attributes and image URLs — as of August 2026.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "dota2-heroes": "./bin/cli.js"
+  },
+  "files": [
+    "heroes.json",
+    "index.js",
+    "index.d.ts",
+    "bin/"
+  ],
+  "scripts": {
+    "test": "node --test heroes.test.js"
+  },
+  "keywords": [
+    "dota2",
+    "dota",
+    "heroes",
+    "gaming"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}

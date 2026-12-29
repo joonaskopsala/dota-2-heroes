@@ -1,6 +1,6 @@
 # Dota 2 Heroes
 
-A complete list of Dota 2 heroes as of August 2026, with names, primary attributes and image URLs sourced from the Steam CDN.
+A complete list of Dota 2 heroes as of December 2026, with names, primary attributes and image URLs sourced from the Steam CDN.
 
 ## Install
 
@@ -54,7 +54,7 @@ npx @jkopsala/dota2-heroes --help
 
 ## Contents
 
-- `heroes.json` — 127 heroes, each with `id`, `name`, `primary_attribute`, and `image`.
+- `heroes.json` — 128 heroes, each with `id`, `name`, `primary_attribute`, and `image`.
 
 ## Running the tests
 

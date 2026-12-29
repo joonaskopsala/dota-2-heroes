@@ -55,708 +55,714 @@
   },
   {
     "id": 10,
+    "name": "Bex & Bogg",
+    "primary_attribute": "intelligence",
+    "image": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/bex.png"
+  },
+  {
+    "id": 11,
     "name": "Bloodseeker",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/bloodseeker.png"
   },
   {
-    "id": 11,
+    "id": 12,
     "name": "Bounty Hunter",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/bounty_hunter.png"
   },
   {
-    "id": 12,
+    "id": 13,
     "name": "Brewmaster",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/brewmaster.png"
   },
   {
-    "id": 13,
+    "id": 14,
     "name": "Bristleback",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/bristleback.png"
   },
   {
-    "id": 14,
+    "id": 15,
     "name": "Broodmother",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/broodmother.png"
   },
   {
-    "id": 15,
+    "id": 16,
     "name": "Centaur Warrunner",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/centaur.png"
   },
   {
-    "id": 16,
+    "id": 17,
     "name": "Chaos Knight",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/chaos_knight.png"
   },
   {
-    "id": 17,
+    "id": 18,
     "name": "Chen",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/chen.png"
   },
   {
-    "id": 18,
+    "id": 19,
     "name": "Clinkz",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png"
   },
   {
-    "id": 19,
+    "id": 20,
     "name": "Clockwerk",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/rattletrap.png"
   },
   {
-    "id": 20,
+    "id": 21,
     "name": "Crystal Maiden",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png"
   },
   {
-    "id": 21,
+    "id": 22,
     "name": "Dark Seer",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/dark_seer.png"
   },
   {
-    "id": 22,
+    "id": 23,
     "name": "Dark Willow",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/dark_willow.png"
   },
   {
-    "id": 23,
+    "id": 24,
     "name": "Dawnbreaker",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/dawnbreaker.png"
   },
   {
-    "id": 24,
+    "id": 25,
     "name": "Dazzle",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/dazzle.png"
   },
   {
-    "id": 25,
+    "id": 26,
     "name": "Death Prophet",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/death_prophet.png"
   },
   {
-    "id": 26,
+    "id": 27,
     "name": "Disruptor",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/disruptor.png"
   },
   {
-    "id": 27,
+    "id": 28,
     "name": "Doom",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/doom_bringer.png"
   },
   {
-    "id": 28,
+    "id": 29,
     "name": "Dragon Knight",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/dragon_knight.png"
   },
   {
-    "id": 29,
+    "id": 30,
     "name": "Drow Ranger",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png"
   },
   {
-    "id": 30,
+    "id": 31,
     "name": "Earth Spirit",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/earth_spirit.png"
   },
   {
-    "id": 31,
+    "id": 32,
     "name": "Earthshaker",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/earthshaker.png"
   },
   {
-    "id": 32,
+    "id": 33,
     "name": "Elder Titan",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/elder_titan.png"
   },
   {
-    "id": 33,
+    "id": 34,
     "name": "Ember Spirit",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/ember_spirit.png"
   },
   {
-    "id": 34,
+    "id": 35,
     "name": "Enchantress",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/enchantress.png"
   },
   {
-    "id": 35,
+    "id": 36,
     "name": "Enigma",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png"
   },
   {
-    "id": 36,
+    "id": 37,
     "name": "Faceless Void",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/faceless_void.png"
   },
   {
-    "id": 37,
+    "id": 38,
     "name": "Grimstroke",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/grimstroke.png"
   },
   {
-    "id": 38,
+    "id": 39,
     "name": "Gyrocopter",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png"
   },
   {
-    "id": 39,
+    "id": 40,
     "name": "Hoodwink",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png"
   },
   {
-    "id": 40,
+    "id": 41,
     "name": "Huskar",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/huskar.png"
   },
   {
-    "id": 41,
+    "id": 42,
     "name": "Invoker",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/invoker.png"
   },
   {
-    "id": 42,
+    "id": 43,
     "name": "Io",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/wisp.png"
   },
   {
-    "id": 43,
+    "id": 44,
     "name": "Jakiro",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/jakiro.png"
   },
   {
-    "id": 44,
+    "id": 45,
     "name": "Juggernaut",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/juggernaut.png"
   },
   {
-    "id": 45,
+    "id": 46,
     "name": "Keeper of the Light",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/keeper_of_the_light.png"
   },
   {
-    "id": 46,
+    "id": 47,
     "name": "Kez",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
   },
   {
-    "id": 47,
+    "id": 48,
     "name": "Kunkka",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/kunkka.png"
   },
   {
-    "id": 48,
+    "id": 49,
     "name": "Largo",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/largo.png"
   },
   {
-    "id": 49,
+    "id": 50,
     "name": "Legion Commander",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/legion_commander.png"
   },
   {
-    "id": 50,
+    "id": 51,
     "name": "Leshrac",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/leshrac.png"
   },
   {
-    "id": 51,
+    "id": 52,
     "name": "Lich",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png"
   },
   {
-    "id": 52,
+    "id": 53,
     "name": "Lifestealer",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/life_stealer.png"
   },
   {
-    "id": 53,
+    "id": 54,
     "name": "Lina",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/lina.png"
   },
   {
-    "id": 54,
+    "id": 55,
     "name": "Lion",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/lion.png"
   },
   {
-    "id": 55,
+    "id": 56,
     "name": "Lone Druid",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/lone_druid.png"
   },
   {
-    "id": 56,
+    "id": 57,
     "name": "Luna",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/luna.png"
   },
   {
-    "id": 57,
+    "id": 58,
     "name": "Lycan",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/lycan.png"
   },
   {
-    "id": 58,
+    "id": 59,
     "name": "Magnus",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/magnataur.png"
   },
   {
-    "id": 59,
+    "id": 60,
     "name": "Marci",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/marci.png"
   },
   {
-    "id": 60,
+    "id": 61,
     "name": "Mars",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/mars.png"
   },
   {
-    "id": 61,
+    "id": 62,
     "name": "Medusa",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png"
   },
   {
-    "id": 62,
+    "id": 63,
     "name": "Meepo",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/meepo.png"
   },
   {
-    "id": 63,
+    "id": 64,
     "name": "Mirana",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png"
   },
   {
-    "id": 64,
+    "id": 65,
     "name": "Monkey King",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/monkey_king.png"
   },
   {
-    "id": 65,
+    "id": 66,
     "name": "Morphling",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/morphling.png"
   },
   {
-    "id": 66,
+    "id": 67,
     "name": "Muerta",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/muerta.png"
   },
   {
-    "id": 67,
+    "id": 68,
     "name": "Naga Siren",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/naga_siren.png"
   },
   {
-    "id": 68,
+    "id": 69,
     "name": "Nature's Prophet",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/furion.png"
   },
   {
-    "id": 69,
+    "id": 70,
     "name": "Necrophos",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/necrolyte.png"
   },
   {
-    "id": 70,
+    "id": 71,
     "name": "Night Stalker",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/night_stalker.png"
   },
   {
-    "id": 71,
+    "id": 72,
     "name": "Nyx Assassin",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/nyx_assassin.png"
   },
   {
-    "id": 72,
+    "id": 73,
     "name": "Ogre Magi",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/ogre_magi.png"
   },
   {
-    "id": 73,
+    "id": 74,
     "name": "Omniknight",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/omniknight.png"
   },
   {
-    "id": 74,
+    "id": 75,
     "name": "Oracle",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/oracle.png"
   },
   {
-    "id": 75,
+    "id": 76,
     "name": "Outworld Destroyer",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/obsidian_destroyer.png"
   },
   {
-    "id": 76,
+    "id": 77,
     "name": "Pangolier",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/pangolier.png"
   },
   {
-    "id": 77,
+    "id": 78,
     "name": "Phantom Assassin",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png"
   },
   {
-    "id": 78,
+    "id": 79,
     "name": "Phantom Lancer",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_lancer.png"
   },
   {
-    "id": 79,
+    "id": 80,
     "name": "Phoenix",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png"
   },
   {
-    "id": 80,
+    "id": 81,
     "name": "Primal Beast",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/primal_beast.png"
   },
   {
-    "id": 81,
+    "id": 82,
     "name": "Puck",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/puck.png"
   },
   {
-    "id": 82,
+    "id": 83,
     "name": "Pudge",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/pudge.png"
   },
   {
-    "id": 83,
+    "id": 84,
     "name": "Pugna",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/pugna.png"
   },
   {
-    "id": 84,
+    "id": 85,
     "name": "Queen of Pain",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/queenofpain.png"
   },
   {
-    "id": 85,
+    "id": 86,
     "name": "Razor",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png"
   },
   {
-    "id": 86,
+    "id": 87,
     "name": "Riki",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png"
   },
   {
-    "id": 87,
+    "id": 88,
     "name": "Ringmaster",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/ringmaster.png"
   },
   {
-    "id": 88,
+    "id": 89,
     "name": "Rubick",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/rubick.png"
   },
   {
-    "id": 89,
+    "id": 90,
     "name": "Sand King",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/sand_king.png"
   },
   {
-    "id": 90,
+    "id": 91,
     "name": "Shadow Demon",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/shadow_demon.png"
   },
   {
-    "id": 91,
+    "id": 92,
     "name": "Shadow Fiend",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png"
   },
   {
-    "id": 92,
+    "id": 93,
     "name": "Shadow Shaman",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/shadow_shaman.png"
   },
   {
-    "id": 93,
+    "id": 94,
     "name": "Silencer",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/silencer.png"
   },
   {
-    "id": 94,
+    "id": 95,
     "name": "Skywrath Mage",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/skywrath_mage.png"
   },
   {
-    "id": 95,
+    "id": 96,
     "name": "Slardar",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/slardar.png"
   },
   {
-    "id": 96,
+    "id": 97,
     "name": "Slark",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png"
   },
   {
-    "id": 97,
+    "id": 98,
     "name": "Snapfire",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/snapfire.png"
   },
   {
-    "id": 98,
+    "id": 99,
     "name": "Sniper",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png"
   },
   {
-    "id": 99,
+    "id": 100,
     "name": "Spectre",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/spectre.png"
   },
   {
-    "id": 100,
+    "id": 101,
     "name": "Spirit Breaker",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png"
   },
   {
-    "id": 101,
+    "id": 102,
     "name": "Storm Spirit",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/storm_spirit.png"
   },
   {
-    "id": 102,
+    "id": 103,
     "name": "Sven",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/sven.png"
   },
   {
-    "id": 103,
+    "id": 104,
     "name": "Techies",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/techies.png"
   },
   {
-    "id": 104,
+    "id": 105,
     "name": "Templar Assassin",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/templar_assassin.png"
   },
   {
-    "id": 105,
+    "id": 106,
     "name": "Terrorblade",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png"
   },
   {
-    "id": 106,
+    "id": 107,
     "name": "Tidehunter",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/tidehunter.png"
   },
   {
-    "id": 107,
+    "id": 108,
     "name": "Timbersaw",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/shredder.png"
   },
   {
-    "id": 108,
+    "id": 109,
     "name": "Tinker",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/tinker.png"
   },
   {
-    "id": 109,
+    "id": 110,
     "name": "Tiny",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/tiny.png"
   },
   {
-    "id": 110,
+    "id": 111,
     "name": "Treant Protector",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/treant.png"
   },
   {
-    "id": 111,
+    "id": 112,
     "name": "Troll Warlord",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png"
   },
   {
-    "id": 112,
+    "id": 113,
     "name": "Tusk",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/tusk.png"
   },
   {
-    "id": 113,
+    "id": 114,
     "name": "Underlord",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/abyssal_underlord.png"
   },
   {
-    "id": 114,
+    "id": 115,
     "name": "Undying",
     "primary_attribute": "strength",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png"
   },
   {
-    "id": 115,
+    "id": 116,
     "name": "Ursa",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png"
   },
   {
-    "id": 116,
+    "id": 117,
     "name": "Vengeful Spirit",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png"
   },
   {
-    "id": 117,
+    "id": 118,
     "name": "Venomancer",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/venomancer.png"
   },
   {
-    "id": 118,
+    "id": 119,
     "name": "Viper",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/viper.png"
   },
   {
-    "id": 119,
+    "id": 120,
     "name": "Visage",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/visage.png"
   },
   {
-    "id": 120,
+    "id": 121,
     "name": "Void Spirit",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/void_spirit.png"
   },
   {
-    "id": 121,
+    "id": 122,
     "name": "Warlock",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/warlock.png"
   },
   {
-    "id": 122,
+    "id": 123,
     "name": "Weaver",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/weaver.png"
   },
   {
-    "id": 123,
+    "id": 124,
     "name": "Windranger",
     "primary_attribute": "agility",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png"
   },
   {
-    "id": 124,
+    "id": 125,
     "name": "Winter Wyvern",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/winter_wyvern.png"
   },
   {
-    "id": 125,
+    "id": 126,
     "name": "Witch Doctor",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/witch_doctor.png"
   },
   {
-    "id": 126,
+    "id": 127,
     "name": "Wraith King",
     "primary_attribute": "charisma",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/skeleton_king.png"
   },
   {
-    "id": 127,
+    "id": 128,
     "name": "Zeus",
     "primary_attribute": "intelligence",
     "image": "https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/zuus.png"

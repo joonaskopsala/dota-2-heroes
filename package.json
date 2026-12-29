@@ -1,6 +1,6 @@
 {
   "name": "@jkopsala/dota2-heroes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Complete list of Dota 2 heroes with names, primary attributes and image URLs — as of August 2026.",
   "main": "index.js",
   "types": "index.d.ts",
